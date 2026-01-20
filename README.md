@@ -1,1 +1,1 @@
-# Bank Deposit Growth Consulting
+This project implements a strategy platform for bank deposit growth consultants using Clarity smart contracts. It manages deposit growth strategies with market segmentation, product mix optimization, campaign tracking, and performance metrics. The system enables consultants to register strategies, add products to their portfolio mix, and record comprehensive campaign performance data including impressions, conversions, and ROI metrics.
